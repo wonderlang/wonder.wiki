@@ -64,7 +64,7 @@ This includes lists, strings, numbers, and objects. Strings (and sometimes numbe
 
 **Name**|**Arguments**|**Info**
 ---|---|---
-len|iterable|length
+len|iterable|length; `O(n)` implementation
 con|iterable, expression|concatenation; if the second argument is a list, it will concatenate each item in the list rather than the list itself 
 cat|iterable, expression|raw concatenation; concatenates with no special type treatment
 rev|iterable|reverse
