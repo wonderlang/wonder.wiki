@@ -94,6 +94,8 @@ dff|iterable, iterable|set difference
 cns|number, iterable|get consecutive overlapping sequences of length number
 ind|iterable|wrap each item in the iterable with a list containing the index of the item and the item itself
 cyc|iterable|generate an infinite list that repeats each item in the iterable
+head|iterable|get the 0th element; works on lists of all lengths (unlike `get 0`)
+tail|iterable|get the rest of the elements excluding the 0th element
 
 ##List
 **Name**|**Arguments**|**Info**
