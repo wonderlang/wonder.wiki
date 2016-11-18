@@ -22,4 +22,4 @@ join "
 " split "" fc rng 0 100
 ```
 
-<sub><a name="f">1</a>: The code _can_ be shortened down to `String.fromCharCode(...Array(100).keys()).replace(/./g,'$&\n')`. But 1) few people would do this, and 2) long function names are still a problem.</sub>
+<sub>**<a name="f">1</a>**: The code _can_ be shortened down to `String.fromCharCode(...Array(100).keys()).replace(/./g,'$&\n')`. But 1) few people would do this, and 2) long function names are still a problem.</sub>
