@@ -23,12 +23,3 @@ join "
 ```
 
 <sub><a name="f">1</a>: The code _can_ be shortened down to `String.fromCharCode(...Array(100).keys()).replace(/./g,'$&\n')`. But 1) few people would do this, and 2) long function names are still a problem.</sub>
-
----
-So, what's the big deal about Wonder?
-
-> Artistic yet functional.
-
-> Strict yet loose.
-
-> Made by the lazy for the lazy.
