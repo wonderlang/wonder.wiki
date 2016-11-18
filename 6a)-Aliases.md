@@ -47,5 +47,3 @@ These are alternative names for functions.
 `!`|not
 `'`|tsp
 `,`|ind
-`*|`|head
-`|*`|tail
