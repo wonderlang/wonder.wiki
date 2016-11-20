@@ -124,6 +124,7 @@ b\@#0
 #. Calling variables as functions
 b 8 #. => 8
 ```
+Note that `ref` can be used on `fn`, `ls`, and `obj` datatypes to force the datatype not to be applied.
 ###Conditional `cond`
 Takes a condition expression and 2 expressions, evaluating one or the other depending on the condition's truth value.
 ```
