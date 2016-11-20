@@ -8,9 +8,9 @@
 Spaces and newlines can be used interchangeably – either for readability or parser cues.
 ```
 #. Readability
-a\["asdf""1324""xyz"]& a1
+a\#["asdf""1324""xyz"]& a1
 #. VS
-a \ ["asdf" "1324" "xyz"]
+a \ #["asdf" "1324" "xyz"]
 & a 1
 
 #. Parser Cues
