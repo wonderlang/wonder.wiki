@@ -95,6 +95,7 @@ f x
 #. f is the function, x is applied to f, y is applied to f x
 (f x)y
 ```
+Note that applying anything to a list or object will get an item at the index.
 ###Partial Application `pt`
 All functions with more than one argument curry their arguments, allowing for partial applications.
 ```
