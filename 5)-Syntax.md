@@ -86,7 +86,7 @@ This executes everything inside it before returning the last result. This can al
 ("asdf"7
 ```
 ###Name `fn`
-Names are valid function/variable names matched by the regex `/[^ \n;0-9".[\]\\(){}@#TF?`]+/g`. You may need to separate names with spaces; for example, `+-` is very different from `+ -`.
+Names are valid function/variable names matched by the regex `/[^ \n;0-9".[\]\\(){}@#TF?\`]+/g`. You may need to separate names with spaces; for example, `+-` is very different from `+ -`.
 ###Application `app`
 Basically, taking a function and applying it to a data type. Applications are right-associative, meaning they will be parsed right-to-left when possible. You may need parentheses if you want an application to be parsed from the left.
 ```
