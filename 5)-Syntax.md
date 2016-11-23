@@ -85,6 +85,20 @@ This executes everything inside it before returning the last result. This can al
 #. You can leave out the trailing parenthesis at the end of a program.
 ("asdf"7
 ```
+###Pattern matching `pm`
+Almost the same syntax as an object, but with a leading `.` and an optional default expression at the end. These act like functions.
+```
+f\ .{
+  0\1;
+  1\3;
+  5\@ol"ayy";
+  @["not 0, 1, or 5: "; #0]
+}
+f 0      #. => 1
+f 1      #. => 3
+f 5      #. => "ayy"
+f "asdf" #. => ["not 0, 1, or 5"; "asdf"]
+```
 ###Name `fn`
 Names are valid function/variable names matched by the regex <code>/[^ \n;0-9".[\]\\(){}@#TF?\`]+/g</code>. You may need to separate names with spaces; for example, `+-` is very different from `+ -`.
 ###Application `app`
