@@ -116,7 +116,7 @@ key|object|list of keys
 val|object|list of values
 pk|list of keys,object|pick key-value pairs whose key appear in the list
 om|list of keys,object|omit key-value pairs whose key appear in the list
-pm|object, string/number|creates a pattern match with the object's key of `@` being the default case.
+pm|object, string/number|creates a pattern match with the object's `@` key as the default case
 
 ##String
 Some of these functions may apply to numbers, too.
