@@ -65,8 +65,7 @@ This includes lists, strings, numbers, and objects. Strings (and sometimes numbe
 **Name**|**Arguments**|**Info**
 ---|---|---
 len|iterable|length; may hang on really large lists
-con|iterable, expression|concatenation; if the second argument is a list, it will concatenate each item in the list rather than the list itself 
-cat|iterable, expression|raw concatenation; concatenates with no special type treatment
+con|iterable, expression|concatenation; if the second argument is a list, it will concatenate each item in the list rather than the list itself
 rev|iterable|reverse
 get|number, iterable|modular indexing
 set|list w/ index and expression, iterable|change item at index to expression
