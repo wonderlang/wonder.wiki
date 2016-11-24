@@ -37,7 +37,6 @@ These are alternative names for functions.
 `><`|join
 `<>`|split
 `++`|con
-`+_`|cat
 `$$`|eval
 `%%`|sleep
 `<|>`|chunk
