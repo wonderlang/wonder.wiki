@@ -7,13 +7,13 @@ To start, you should familiarize yourself with the Wonder source code (especiall
 Pay special attention to: 
 
 - `len`: length calculation
-- `tru`, `str`, `num`, `ls`, `obj`, `vr`, `app`, `pt`, `def`, `fn`, `a`, `rgx`: convenience functions for wrapping/coercing into datatypes
+- `tru`, `str`, `num`, `ls`, `obj`, `vr`, `app`, `pt`, `def`, `fn`, `a`, `rgx`, `pm`: convenience functions for wrapping/coercing into datatypes
 - `form`, `sform`: output formatting
 - `pkg`: gets packages by name
 - `cm`, `vs`: `cm` holds built-in functions, `vs` holds preinitialized variables
 - `error`, `ERR`: error display/formatting
 - `ua`: handling de Bruijn indices substitution for applications with `def`
-- `I`, `exec`: `I` simplifies the parse tree, `exec` decides when to stop executing `I`
+- `I`: The function that simplifies parsed JSON representations
 
 ##Small Example
 Assumes that all of these files (except for `usage.wr`) are contained in a package called `x`.
