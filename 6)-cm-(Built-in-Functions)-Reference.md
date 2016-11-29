@@ -67,7 +67,8 @@ This includes lists, strings, numbers, and objects. Strings (and sometimes numbe
 len|iterable|length; may hang on really large lists
 con|iterable, expression|concatenation; if the second argument is a list, it will concatenate each item in the list rather than the list itself
 rev|iterable|reverse
-get|number, iterable|modular indexing
+get|number/string, iterable|indexing; modular behavior on non-objects
+iget|number/string, iterable|indexing; no modular behavior, safe for infinite lists
 set|list w/ index and expression, iterable|change item at index to expression; also works on pattern matches
 ins|list w/ index and expression, iterable|add expression to list at index; same as `set` when called on objects and pattern matches
 tk|number, iterable|get the first _n_ items in the iterable
