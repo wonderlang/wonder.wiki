@@ -7,5 +7,6 @@ Valid escape codes to use:
 - `#n`: Newline.
 - `#r`: Carriage return.
 - `#t`: Tab.
+- `#v`: Vertical tab.
 - `#e`: Escape.
 - `#a`: Alert.
