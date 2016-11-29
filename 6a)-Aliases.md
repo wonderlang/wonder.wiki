@@ -34,7 +34,9 @@ These are alternative names for functions.
 `:`|get
 `:^`|iget
 `:=`|set
+`:=^`|iset
 `:+`|ins
+`:+^`|iins
 `><`|join
 `<>`|split
 `++`|con
