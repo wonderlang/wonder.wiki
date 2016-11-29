@@ -8,3 +8,4 @@ Valid escape codes to use:
 - `#r`: Carriage return.
 - `#t`: Tab.
 - `#e`: Escape.
+- `#a`: Alert.
