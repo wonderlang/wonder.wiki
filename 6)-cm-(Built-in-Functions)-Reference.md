@@ -82,6 +82,7 @@ find|function, iterable|returns first element that returns truthy when applied t
 every|function, iterable|returns whether every element return truthy when applied to function
 some|function, iterable|returns whether some elements return truthy when applied to function
 sort|function, iterable|sort iterable based on the results of applying each item to function
+iO|expression, iterable|gets all indices in the iterable where the expression is equal to the item
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
 chunk|number, iterable|chunk the iterable into parts with lengths of number
