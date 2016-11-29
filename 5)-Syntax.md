@@ -136,7 +136,7 @@ a\5
 #. Store @#0 to b
 b\@#0
 
-#. Calling variables as a value
+#. Calling variables as a value using ref
 #a  #. => 5
 #. Calling variables as functions
 b 8 #. => 8
