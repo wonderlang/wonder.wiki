@@ -162,8 +162,8 @@ Takes a condition expression and 2 expressions, evaluating one or the other depe
 ###Regular Expression `rgx`
 Not considered or treated as a true datatype, but is a standard format nonetheless. Regex's can either be a standalone string or a `R` function application with the regex body and its flag. Wonder currently uses the [XRegExp](http://xregexp.com) flavor, although there are plans to create a custom flavor.
 ```
-".+\s"     #. A basic regex
-R".+\s""g" #. A regex with the global flag
+`.+\s`   #. A basic regex
+`.+\s`g  #. A regex with the global flag
 ```
 ###Evaluation Block `ev`
 This is an easy way to evaluate an expression with a local scope and custom variable. Each evaluation block takes a series of expressions wrapped in `()`, followed by a valid variable declaration.
