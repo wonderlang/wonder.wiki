@@ -112,6 +112,11 @@ f x
 Builtin functions (such as those in `cm`) will always have either 1 or 2 curried arguments. The parser will attempt to apply 2 arguments to any `fn`s; however, you can use expression lists to apply more arguments (`(((f x y)z)a)b`).
 
 Note that applying anything to a list or object will get an item at the index.
+###Composition `comp`
+Acts like a partial application to `ss`. Each composition can take `fn`, `def`, `arg`, `ls`, `obj`, `pm`, and `ref`.
+```
+a.b.c #. => ss [a;b;c]
+```
 ###Partial Application `pt`
 All functions with more than one argument curry their arguments, allowing for partial applications.
 ```
