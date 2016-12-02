@@ -116,6 +116,7 @@ Note that applying anything to a list or object will get an item at the index.
 Acts like a partial application to `ss`. Each composition can take `fn`, `def`, `arg`, `ls`, `obj`, `pm`, and `ref`.
 ```
 a.b.c #. => ss [a;b;c]
+(+8).(*9)._ 5 #. => _5 => _45 => _37
 ```
 ###Partial Application `pt`
 All functions with more than one argument curry their arguments, allowing for partial applications.
