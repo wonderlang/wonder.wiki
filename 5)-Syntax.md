@@ -85,6 +85,7 @@ This executes everything inside it before returning the last result. This can al
 #. You can leave out the trailing parenthesis at the end of a program.
 ("asdf"7
 ```
+You can force anything to be applied by wrapping it inside an expression list.
 ###Pattern matching `pm`
 Almost the same syntax as an object, but with a leading `.` and an optional default expression at the end. These act like functions.
 ```
@@ -101,8 +102,10 @@ f "asdf" #. => ["not 0, 1, or 5"; "asdf"]
 ```
 ###Name `fn`
 Names are valid function/variable names matched by the regex <code>/[^ \n;0-9".[\]\\(){}@#TF?\`]+/g</code>. You may need to separate names with spaces; for example, `+-` is very different from `+ -`.
+
+Name applications try to find from user-defined variable names before using builtin function names.
 ###Application `app`
-Basically, taking a function and applying it to a data type. Applications are right-associative, meaning they will be parsed right-to-left when possible. You may need parentheses if you want an application to be parsed from the left.
+Basically, taking a data type and applying it to another data type. Applications are right-associative, meaning they will be parsed right-to-left when possible. You may need parentheses if you want an application to be parsed from the left.
 ```
 #. f is the function, x is applied to f
 f x
@@ -111,9 +114,9 @@ f x
 ```
 Builtin functions (such as those in `cm`) will always have either 1 or 2 curried arguments. The parser will attempt to apply 2 arguments to any `fn`s; however, you can use expression lists to apply more arguments (`(((f x y)z)a)b`).
 
-Note that applying anything to a list or object will get an item at the index.
+List and object applications act as indexing using `get`.
 ###Composition `comp`
-Acts like a partial application to `ss`. Each composition can take `fn`, `def`, `arg`, `ls`, `obj`, `pm`, and `ref`.
+Acts like a partial application to `ss`. Each composition can take any applicable datatype except for `pt`.
 ```
 a.b.c #. => ss [a;b;c]
 (+8).(*9)._ 5 #. => _5 => _45 => _37
@@ -147,7 +150,7 @@ b\@#0
 #. Calling variables as functions
 b 8 #. => 8
 ```
-Note that `ref` can be used on `fn`, `ls`, `def`, `pm`, `arg`, and `obj` datatypes to force the datatype not to be applied.
+Note that `ref` can be used on any applicable datatype that is not `pt`.
 ###Conditional `cond`
 Takes a condition expression and 2 expressions, evaluating one or the other depending on the condition's truth value.
 ```
@@ -171,6 +174,7 @@ Wonder currently uses the [XRegExp](http://xregexp.com) flavor, although there a
 `.+\s`   #. A basic regex
 `.+\s`g  #. A regex with the global flag
 ```
+Regex applications act as matches using `mstr`.
 ###Evaluation Block `ev`
 This is an easy way to evaluate an expression with a local scope and custom variable. Each evaluation block takes a series of expressions wrapped in `()`, followed by a valid variable declaration.
 ```
