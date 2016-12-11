@@ -51,6 +51,7 @@ js|string|execute Node.js code
 fc|number / list|from charcode
 tc|string|to charcode
 bool|expression|to boolean
+tru|expression|to boolean, but converts 0 to true
 num|string|to number
 str|expression|to string
 src|expression|to source as string
@@ -80,10 +81,12 @@ tkwh|function, iterable|takes elements from iterable until function returns trut
 drwl|function, iterable|drops elements from iterable until function returns truthy
 fltr|function, iterable|remove elements that return falsy when applied to function
 find|function, iterable|returns first element that returns truthy when applied to function
+findi|function, iterable|returns index of first element that returns truthy when applied to function
 every|function, iterable|returns whether every element return truthy when applied to function
 some|function, iterable|returns whether some elements return truthy when applied to function
 sort|function, iterable|sort iterable based on the results of applying each item to function
 iO|expression, iterable|gets all indices in the iterable where the expression is equal to the item
+fiO|expression, iterable|returns the first element in the list result of `iO` or `F` on failure; works on infinite lists
 sum|iterable|add all items in iterable
 prod|iterable|multiply all items in iterable
 chunk|number, iterable|chunk the iterable into parts with lengths of number
@@ -126,7 +129,7 @@ Some of these functions may apply to numbers, too.
 split|regex, string|split 1st arg using 2nd arg
 mstr|regex, string|returns an object with all regex matches on the string, excluding capture group matches
 xstr|regex, string|returns an object with the first regex match on the string along with other data
-sstr|regex, string|returns the index of the first match 
+sstr|regex, string|returns the index of the first match or `F` on fail
 rstr|list w/ regex and substitution function, string|replace any matches in the string using the substitution function (which should take in a `xstr`-style list and return a substitution string/data) or string
 Rstr|list w/ regex and substitution function, string|repeatedly applies `rstr` with arguments until regex no longer matches string
 gstr|regex, string|returns a list of lines that the regex matches
