@@ -128,6 +128,7 @@ mstr|regex, string|returns an object with all regex matches on the string, exclu
 xstr|regex, string|returns an object with the first regex match on the string along with other data
 sstr|regex, string|returns the index of the first match 
 rstr|list w/ regex and substitution function, string|replace any matches in the string using the substitution function (which should take in a `xstr`-style list and return a substitution string/data) or string
+Rstr|list w/ regex and substitution function, string|repeatedly applies `rstr` with arguments until regex no longer matches string
 lc|string|lowercase
 uc|string|uppercase
 
