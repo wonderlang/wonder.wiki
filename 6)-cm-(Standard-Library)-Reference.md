@@ -10,7 +10,7 @@ ol|expression|outputs (no trailing newline) as string, returns arg
 wf|file path as string, edits as string|overwrites file with edit, returns edit
 
 ##Math/Number
-All of these functions are done with the help of All trig-related functions use radians.
+Almost all of these functions are done with the help of [decimal.js](http://mikemcl.github.io/decimal.js/). All trig-related functions use radians.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
@@ -29,6 +29,7 @@ neg|number|negates number
 rnd|0 < integer <= 1000|generates random float with given integer precision
 hypot|number, number|(1st arg)^2 + (2nd arg)^2
 hx, bn, ot|number|decimal to hex/binary/octal
+fac|number|factorization
 
 ##Logic
 **Name**|**Arguments**|**Info**
