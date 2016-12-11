@@ -129,6 +129,8 @@ xstr|regex, string|returns an object with the first regex match on the string al
 sstr|regex, string|returns the index of the first match 
 rstr|list w/ regex and substitution function, string|replace any matches in the string using the substitution function (which should take in a `xstr`-style list and return a substitution string/data) or string
 Rstr|list w/ regex and substitution function, string|repeatedly applies `rstr` with arguments until regex no longer matches string
+gstr|regex, string|returns a list of lines that the regex matches
+Gstr|regex, string|returns a list of lines that the regex doesn't match
 lc|string|lowercase
 uc|string|uppercase
 
