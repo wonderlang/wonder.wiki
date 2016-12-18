@@ -116,13 +116,13 @@ Builtin functions (such as those in `cm`) will always have either 1 or 2 curried
 
 List and object applications act as indexing using `get`.
 ###Unary-Forced Application `uapp`
-Forces a function name to take exactly one argument. This is considered a parser cue.
+Forces a function name to take exactly one argument through `'`. This is considered a parser cue.
 ```
 & !3 2
 #. VS
 (& !3) 2
 #. VS
-& ?!3 2
+& '!3 2
 ```
 ###Composition `comp`
 Acts like a partial application to `ss`. Each composition can take any applicable datatype except for `pt`.
