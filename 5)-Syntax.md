@@ -29,14 +29,14 @@ What's the difference? Well, the first line is 2 expressions: a declaration and 
 
 ##Types
 ###Number `num`
-Numbers can have a precision of up to 1000 as set with the `E` function. Negation is achieved with the `_` function.
+Numbers can have a precision of up to 1000 as set with the `E` function. Negation is achieved with `_`.
 ```
 1234
 1.234
 .234
-0.234
+_0.234
 5.8e6
-5.8e-6
+5.8e_6
 oo #. Infinity
 ```
 Hex, binary, and octal literals are also allowed and can have decimals:
