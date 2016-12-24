@@ -42,7 +42,7 @@ not|expression|logical NOT
 and, or, xor|expression, expression|logical AND, OR, and XOR
 
 ##Conversion
-See [Conversions](https://github.com/wonderlang/wonder/wiki/8\)-Conversions) for more info.
+Most functions will do conversion for you; these are still quite useful though.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
