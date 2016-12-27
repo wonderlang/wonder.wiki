@@ -30,6 +30,8 @@ rnd|0 < number <= 1000|generates random float with given integer precision
 hypot|number, number|(1st arg)^2 + (2nd arg)^2
 hx, bn, ot|number|decimal to hex/binary/octal
 fac|number|factorization
+pr|number|primality test
+pfac|number|prime factorization
 gcd, lcm|number, number|factor-related functions
 
 ##Logic
