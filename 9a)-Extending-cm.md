@@ -4,17 +4,6 @@ Making new built-in functions is much easier with the `js` function. `js` execut
 
 To start, you should familiarize yourself with the Wonder source code (especially `interpreter.js` and `wonder.pegjs`). This is pretty good for learning how Wonder works and will give you a wider range of options for your builtins. However, the code is not too readable as of now, so good luck 😬
 
-Pay special attention to: 
-
-- `len`: length calculation
-- `tru`, `str`, `num`, `ls`, `obj`, `vr`, `app`, `pt`, `def`, `fn`, `a`, `rgx`, `pm`: convenience functions for wrapping/coercing into datatypes
-- `form`, `sform`: output formatting
-- `pkg`: gets packages by name
-- `cm`, `vs`: `cm` holds built-in functions, `vs` holds preinitialized variables
-- `error`, `ERR`: error display/formatting
-- `ua`: handling de Bruijn indices substitution for applications with `def`
-- `I`: The function that simplifies parsed JSON representations
-
 ##Small Example
 Assumes that all of these files (except for `usage.wr`) are contained in a package called `x`.
 ###pkg
