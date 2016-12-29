@@ -102,6 +102,10 @@ dff|iterable, iterable|set difference
 cns|number, iterable|get consecutive overlapping sequences of length number
 ind|iterable|wrap each item in the iterable with a list containing the index of the item and the item itself
 cyc|iterable|generate an infinite list that repeats each item in the iterable
+perm, comb|number, iterable|generates all possible length-_n_ permutations/combinations of the iterable's items
+pows|iterable|generates a power set of the iterable's items
+cprd|list of iterables with length > 1|performs Cartesian product on the iterables
+base|number, iterable|generates a length-_n_ "number" base system using the iterable's items as digits
 
 ##List
 **Name**|**Arguments**|**Info**
