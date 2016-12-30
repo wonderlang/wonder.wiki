@@ -1,4 +1,6 @@
-**NOTE:** Extending `cm` is rather risky and should only be used sparingly. `js` is an extremely powerful function that can potentially ruin the interpreter (or, even worse, your computer). Only do this if you know very well what you're doing - otherwise, sticking with pure Wonder will keep things just fine.
+**NOTE 1:** Extending `cm` is rather risky and should only be used sparingly. `js` is an extremely powerful function that can potentially ruin the interpreter (or, even worse, your computer). Only do this if you know very well what you're doing - otherwise, sticking with pure Wonder will keep things just fine.
+
+**NOTE 2:** These techniques also apply to `vs` and other interpreter structures.
 
 Making new built-in functions is much easier with the `js` function. `js` executes within the context of the interpreter itself, so Javascript code executed by `js` has full access to interpreter functions.
 
