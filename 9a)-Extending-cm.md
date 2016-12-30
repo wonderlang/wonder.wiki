@@ -23,6 +23,6 @@ cm.test=x=>str("Test passed!")
 ```
 ###usage.wr
 ```
-pkg"x";test0
+pkg "x"; test ()
 ```
 This should return `"Test passed!"`
