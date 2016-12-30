@@ -12,7 +12,7 @@ x.wr
 ```
 ###x.wr
 ```
-js rf "x.js"
+js rf js "__dirname+'/wpm/x/x.js'"
 ```
 It's cleaner to keep the Javascript in a separate file to avoid any backslash-escaping issues.
 ###x.js
