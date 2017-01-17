@@ -113,14 +113,14 @@ f x
 (f x)y
 ```
 Builtin functions (such as those in `cm`) will always have either 1 or 2 curried arguments. The parser will attempt to apply 2 arguments to any `fn`s; however, you can use expression lists to apply more arguments (`(((f x y)z)a)b`).
-###Unary-Forced Application `uapp`
+###Unary Name `ufn`
 Forces a function name to take exactly one argument through `'`. This is considered a parser cue.
 ```
 (& ! 3) 2
 #. VS
 & '! 3 2
 ```
-###Reverse-Forced Application `tapp`
+###Reverse Name `tfn`
 Forces a function name to apply its arguments in reverse through `^`. This is considered a parser cue.
 ```
 - 3 2
