@@ -1,6 +1,6 @@
 ##`wonder`
 ```
-wonder [--f=path/to/code.wr] [--expr]
+wonder [--f="str"] [--expr] [--tk=n]
 ```
 If no flags are given, then a REPL will open up instead.
 
