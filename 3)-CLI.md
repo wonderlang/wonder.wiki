@@ -8,7 +8,7 @@ Flag|Description
 ---|---
 `f`|Required, string. Path to file containing code.
 `expr`|Optional, boolean defaulting to `true`. If true, then the result of the expression(s) will be output along with any other calls to output functions. Otherwise, the only output will come from calls to output functions.
-`tk`|Optional, number defaulting to 10. The amount of items to display when outputting infinite list sources.
+`tk`|Optional, number defaulting to 0. The amount of items to display when outputting infinite list sources.
 
 ##`delishusly`
 This is the package manager for Wonder.
