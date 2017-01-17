@@ -120,6 +120,13 @@ Forces a function name to take exactly one argument through `'`. This is conside
 #. VS
 & '! 3 2
 ```
+###Reverse-Forced Application `tapp`
+Forces a function name to apply its arguments in reverse through `^`. This is considered a parser cue.
+```
+- 3 2
+#. Is equivalent to
+^- 2 3
+```
 ###Composition `comp`
 Acts like a partial application to `ss`. Each composition can take any applicable datatype.
 ```
