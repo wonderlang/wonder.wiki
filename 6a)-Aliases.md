@@ -16,7 +16,7 @@ These are alternative names for functions.
 `-`|sub
 `|-`|trunc
 `=`|eq
-`==`|eqs
+`==`|Eq
 `>`|gt
 `<`|lt
 `>=`|gteq
