@@ -10,3 +10,10 @@ Valid escape codes to use:
 - `#v`: Vertical tab.
 - `#e`: Escape.
 - `#a`: Alert.
+
+There is also the interpolation syntax:
+
+```
+"asdf#(+1 1)xyz"
+```
+Escape the interpolation by prepending a backslash in front of the `#`.
