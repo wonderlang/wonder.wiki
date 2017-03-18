@@ -6,22 +6,22 @@ Making new built-in functions is much easier with the `js` function. `js` execut
 
 To start, you should familiarize yourself with the Wonder source code (especially `interpreter.js` and `wonder.pegjs`). This is pretty good for learning how Wonder works and will give you a wider range of options for your builtins. However, the code is not too readable as of now, so good luck 😬
 
-##Small Example
+## Small Example
 Assumes that all of these files (except for `usage.wr`) are contained in a package called `x`.
-###pkg
+### pkg
 ```
 x.wr
 ```
-###x.wr
+### x.wr
 ```
 js rf js "__dirname+'/wpm/x/x.js'"
 ```
 It's cleaner to keep the Javascript in a separate file to avoid any backslash-escaping issues.
-###x.js
+### x.js
 ```
 cm.test=x=>str("Test passed!")
 ```
-###usage.wr
+### usage.wr
 ```
 pkg "x"; test ()
 ```
