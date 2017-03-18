@@ -1,6 +1,7 @@
 Built-in functions are always prefixed and will only contain 1 or 2 arguments.
 
 ##I/O
+
 **Name**|**Arguments**|**Info**
 ---|---|---
 rl|n/a|string from user input
@@ -10,6 +11,7 @@ ol|expression|outputs (no trailing newline) as string, returns arg
 wf|file path as string, edits as string|overwrites file with edit, returns edit
 
 ##Math/Number
+
 Almost all of these functions are done with the help of [decimal.js](http://mikemcl.github.io/decimal.js/). All trig-related functions use radians.
 
 **Name**|**Arguments**|**Info**
@@ -35,6 +37,7 @@ pfac|number|prime factorization
 gcd, lcm|number, number|factor-related functions
 
 ##Logic
+
 **Name**|**Arguments**|**Info**
 ---|---|---
 cmp|number, number|-1, 0, or 1 if x is <, =, or > 1
@@ -109,6 +112,7 @@ cprd|list of iterables with length > 1|performs Cartesian product on the iterabl
 base|number, iterable|generates a length-_n_ "number" base system using the iterable's items as digits
 
 ##List
+
 **Name**|**Arguments**|**Info**
 ---|---|---
 max, min|list of numbers|maximum and minimum numbers
@@ -148,6 +152,7 @@ lc|string|lowercase
 uc|string|uppercase
 
 ##Function
+
 **Name**|**Arguments**|**Info**
 ---|---|---
 S|expression, expression|apply 2nd arg to 1st arg
@@ -158,6 +163,7 @@ I|expression|return expression
 tt|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
 
 ##Program Flow
+
 **Name**|**Arguments**|**Info**
 ---|---|---
 sleep|number|halt the program for number of microseconds
