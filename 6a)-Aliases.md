@@ -1,4 +1,3 @@
-#Aliases
 These are alternative names for functions.
 
 **Alias**|**Function**
