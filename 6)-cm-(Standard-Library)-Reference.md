@@ -1,6 +1,6 @@
 Built-in functions are always prefixed and will only contain 1 or 2 arguments.
 
-##I/O
+## I/O
 
 **Name**|**Arguments**|**Info**
 ---|---|---
@@ -10,7 +10,7 @@ os|expression|outputs (no trailing newline) as source, returns arg
 ol|expression|outputs (no trailing newline) as string, returns arg
 wf|file path as string, edits as string|overwrites file with edit, returns edit
 
-##Math/Number
+## Math/Number
 
 Almost all of these functions are done with the help of [decimal.js](http://mikemcl.github.io/decimal.js/). All trig-related functions use radians.
 
@@ -36,7 +36,7 @@ pr|number|primality test
 pfac|number|prime factorization
 gcd, lcm|number, number|factor-related functions
 
-##Logic
+## Logic
 
 **Name**|**Arguments**|**Info**
 ---|---|---
@@ -48,7 +48,7 @@ if|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the
 not|expression|logical NOT
 and, or, xor|expression, expression|logical AND, OR, and XOR
 
-##Conversion
+## Conversion
 Most functions will do conversion for you; these are still quite useful though.
 
 **Name**|**Arguments**|**Info**
@@ -68,7 +68,7 @@ var|variable, expression|store expression under variable name
 obj|list w/ iterables of length>2|convert list to object w/ each iterable as a key-value pair
 obl|list|convert list to object with indices as keys
 
-##Iterables
+## Iterables
 This includes lists, strings, numbers, and objects. Strings (and sometimes numbers) will often be treated as single-char lists.
 
 **Name**|**Arguments**|**Info**
@@ -111,7 +111,7 @@ pows|iterable|generates a power set of the iterable's items
 cprd|list of iterables with length > 1|performs Cartesian product on the iterables
 base|number, iterable|generates a length-_n_ "number" base system using the iterable's items as digits
 
-##List
+## List
 
 **Name**|**Arguments**|**Info**
 ---|---|---
@@ -125,7 +125,7 @@ tsp|list w/ 2 iterables|transpose; swaps rows with columns
 zip|function, list w/ 2 lists|map `sS` over the 2nd argument transposed
 flat|list|flatten list by 1 level
 
-##Object
+## Object
 Some of these function can be used on lists.
 
 **Name**|**Arguments**|**Info**
@@ -135,7 +135,7 @@ val|object|list of values
 pk|list of keys,object|pick key-value pairs whose key appear in the list
 om|list of keys,object|omit key-value pairs whose key appear in the list
 
-##String
+## String
 Some of these functions may apply to numbers, too.
 
 **Name**|**Arguments**|**Info**
@@ -151,7 +151,7 @@ Gstr|regex, string|returns a list of lines that the regex doesn't match
 lc|string|lowercase
 uc|string|uppercase
 
-##Function
+## Function
 
 **Name**|**Arguments**|**Info**
 ---|---|---
@@ -162,7 +162,7 @@ K|expression, expression|return 1st arg
 I|expression|return expression
 tt|function/partial application|returns a function that applies arguments in reverse order; **only works on builtins**
 
-##Program Flow
+## Program Flow
 
 **Name**|**Arguments**|**Info**
 ---|---|---
