@@ -1,13 +1,13 @@
 ## `wonder`
 ```
-wonder [--f="str"] [--expr] [--tk=n]
+wonder [--f=path | --e="str"]
 ```
 If no flags are given, then a REPL will open up instead.
 
 Flag|Description
 ---|---
-`f`|Required, string. Path to file containing code.
-`expr`|Optional, boolean defaulting to `true`. If true, then the result of the expression(s) will be output along with any other calls to output functions. Otherwise, the only output will come from calls to output functions.
+`f`|Path string. Path to file containing code.
+`e`|String. Expression as a string.
 
 ## `delishusly`
 This is the package manager for Wonder.
