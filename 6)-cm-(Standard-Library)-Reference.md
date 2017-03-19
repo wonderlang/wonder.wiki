@@ -4,6 +4,7 @@ Built-in functions are always prefixed and will only contain 1 or 2 arguments.
 
 **Name**|**Arguments**|**Info**
 ---|---|---
+eX|boolean|sets whether to output last evaluated result
 rl|n/a|string from user input
 rf|file path as string|file contents as string
 os|expression|outputs (no trailing newline) as source, returns arg
@@ -46,7 +47,7 @@ eq|expression, expression|checks if 2 expressions are loosely equal
 Eq|expression, expression|checks if 2 items are strictly equal (including types)
 if|expression, list w/ 2 functions|if the expression is truthy, apply `T` to the 1st function in the list; otherwise, apply `F` to the 2nd function in the list
 not|expression|logical NOT
-and, or, xor|expression, expression|logical AND, OR, and XOR
+and, or, xor|boolean, boolean|logical AND, OR, and XOR
 
 ## Conversion
 Most functions will do conversion for you; these are still quite useful though.
@@ -115,6 +116,7 @@ base|number, iterable|generates a length-_n_ "number" base system using the iter
 
 **Name**|**Arguments**|**Info**
 ---|---|---
+tK|number|sets the amount of list items for `sform` to output
 max, min|list of numbers|maximum and minimum numbers
 rng|number, number|exclusive range; can be an infinite range
 join|string, list|join list using string
