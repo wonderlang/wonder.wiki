@@ -18,6 +18,7 @@ Almost all of these functions are done with the help of [decimal.js](http://mike
 **Name**|**Arguments**|**Info**
 ---|---|---
 E|number|sets decimal precision of numbers
+fix|number, number|forces first argument to have decimal precision specified second argument, adding trailing zeroes if necessary
 abs|number|absolute value of number
 asin, acos, atan, asinh, acosh, atanh|number|arctrig functions
 atant|number, number|uses 2nd arg to determine sign of the atan function
