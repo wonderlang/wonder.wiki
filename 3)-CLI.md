@@ -1,12 +1,11 @@
 ## `wonder`
 ```
-wonder [--f=path | --e="str"]
+wonder [path | -e "str"]
 ```
-If no flags are given, then a REPL will open up instead.
+If no flags or paths are given, then a REPL will open up instead.
 
 Flag|Description
 ---|---
-`f`|Path string. Path to file containing code.
 `e`|String. Expression as a string.
 
 ## `delishusly`
