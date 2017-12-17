@@ -87,7 +87,7 @@ tk|number, iterable|remove the first _n_ items in the iterable
 map|function, iterable|apply each item in list to function
 fold|list w/ 2-arg function and expression, iterable|expression is accumulator, folds w/ function and iterable
 foldr|list w/ 2-arg function and expression, iterable|same as fold but from the right
-tkwh|function, iterable|takes elements from iterable until function returns truthy
+tkwl|function, iterable|takes elements from iterable until function returns truthy
 drwl|function, iterable|drops elements from iterable until function returns truthy
 fltr|function, iterable|remove elements that return falsy when applied to function
 find|function, iterable|returns first element that returns truthy when applied to function
