@@ -41,7 +41,7 @@ These are alternative names for functions.
 `++`|con
 `$$`|eval
 `%%`|sleep
-`<|>`|chunk
+`<\|>`|chunk
 `&`|and
 `\|`|or
 `$`|xor
