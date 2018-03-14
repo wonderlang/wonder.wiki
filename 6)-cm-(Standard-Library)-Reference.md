@@ -9,6 +9,7 @@ rl|n/a|string from user input
 rf|file path as string|file contents as string
 os|expression|outputs (no trailing newline) as source, returns arg
 ol|expression|outputs (no trailing newline) as string, returns arg
+oN|expression|outputs (with trailing newline) as string, returns arg
 wf|file path as string, edits as string|overwrites file with edit, returns edit
 
 ## Math/Number
