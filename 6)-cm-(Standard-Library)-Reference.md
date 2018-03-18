@@ -31,7 +31,7 @@ lt, ln|number|base 10 and natural log
 log|number, number|2nd number is base
 sign|number|-1, 0, or 1 depending on the number's sign
 neg|number|negates number
-rnd|0 < number <= 1000|generates random float with given integer precision
+rnd|number|generates random float with given integer precision
 hypot|number, number|(1st arg)^2 + (2nd arg)^2
 hx, bn, ot|number|decimal to hex/binary/octal
 fac|number|factorization
