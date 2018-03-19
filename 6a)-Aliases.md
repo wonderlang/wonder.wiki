@@ -28,6 +28,7 @@ These are alternative names for functions.
 `~>`|drwl
 `!>`|fltr
 `:>`|find
+`,>`|findi
 `*>`|every
 `/>`|some
 `:`|get
