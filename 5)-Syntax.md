@@ -149,6 +149,13 @@ Wonder's lambda system uses a zero-indexed version of De Bruijn indices. `@` is 
 #. aka the K-combinator
 @@#1
 ```
+For greatly increased readability, you can use lambdas with named arguments.
+```
+#. I-combinator using a named argument
+a\\#a
+#. K-combinator using a named argument
+a\\b\\#b
+```
 ### Variable Declaration `var` and Variable Reference `ref`
 Takes an expression and stores it to a valid name for future use. Variables can be overwritten. The parser will try to guess whether a variable should be applied or not; adding `#` in front of a variable will force it to be a value rather than an applicable function.
 ```
