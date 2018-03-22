@@ -84,7 +84,7 @@ iget, iset, iins|number/string, iterable|indexing; no modular behavior, safe for
 set|list w/ index and expression, iterable|change item at index to expression; also works on pattern matches
 ins|list w/ index and expression, iterable|add expression to list at index; same as `set` when called on objects and pattern matches
 tk|number, iterable|get the first _n_ items in the iterable
-tk|number, iterable|remove the first _n_ items in the iterable
+dp|number, iterable|remove the first _n_ items in the iterable
 map|function, iterable|apply each item in list to function
 fold|list w/ 2-arg function and expression, iterable|expression is accumulator, folds w/ function and iterable
 foldr|list w/ 2-arg function and expression, iterable|same as fold but from the right
@@ -118,7 +118,7 @@ base|number, iterable|generates a length-_n_ "number" base system using the iter
 
 **Name**|**Arguments**|**Info**
 ---|---|---
-tK|number|sets the amount of list items for `sform` to output
+tK|number|sets the amount of list items to output
 max, min|list of numbers|maximum and minimum numbers
 rng|number, number|exclusive range; can be an infinite range
 join|string, list|join list using string
