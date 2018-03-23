@@ -173,19 +173,19 @@ Note that `ref` can be used on any applicable datatype that is not `pt`.
 ### Conditional `cond`
 Takes a condition expression and 2 expressions, evaluating one or the other depending on the condition's truth value.
 ```
-[T?T?F]
+(T?T?F)
 #. is the same as
-[T??F]
+(T??F)
 #. or
-[T?T?]
+(T?T?)
 #. or
-[T??]
+(T??)
 
-[T?5?6] #. => 5
-[F?5?6] #. => 6
+(T?5?6) #. => 5
+(F?5?6) #. => 6
 
 #. each non-condition part can take multiple expressions
-[T?+4 5;-6 7?9 8 6]
+(T?+4 5;-6 7?9 8 6)
 ```
 ### Regular Expression `rgx`
 Wonder currently uses the [XRegExp](http://xregexp.com) flavor, although there are plans to create a custom flavor.
