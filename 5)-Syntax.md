@@ -71,7 +71,7 @@ Lists are zero-indexed and can contain all data types.
 #. You can leave out the trailing bracket at the end of a program.
 [1 2 3 4 "asdf"
 ```
-# List Comprehension `lsc`
+### List Comprehension `lsc`
 List comprehensions provide an alternate way to construct lists.
 ```
 [+1 #x ? x\[1 2 3 4]]                        #. => [2 3 4 5]
