@@ -21,9 +21,9 @@ a \ #["asdf" "1324" "xyz"]
 
 In addition, you may need to use a semicolon to separate an expression.
 ```
-a\@5;[1 2 a4;5]
+a\@5;[1 2 a 4;5]
 #. VS
-a\@5[1 2 a4 5]
+a\@5[1 2 a 4 5]
 ```
 What's the difference? Well, the first line is 2 expressions: a declaration and a list, but the second line is merely an application nested inside a declaration. Also, inside the list, there is a 1-argument application for the first line, but the second line contains a 2-argument application.
 
@@ -69,12 +69,30 @@ Lists are zero-indexed and can contain all data types.
 [1"asdf"2 3 4]   #. Spaces are only necessary for parser cues
 
 #. You can leave out the trailing bracket at the end of a program.
-[1 2 3 4"asdf
+[1 2 3 4 "asdf"
+```
+# List Comprehension `lsc`
+List comprehensions provide an alternate way to construct lists.
+```
+[+1 #x ? x\[1 2 3 4]]                        #. => [2 3 4 5]
+                                             #. basic list comprehension
+[+1 #x ? x\[1 2 3 4 5 6]; < #x 4]            #. => [2 3 4]
+                                             #. list comprehension with a filter
+[[x;y] ? x\[1 2 3 4]; y\[1 2 3 4]]           #. => [[1 1][1 2][1 3][1 4][2 1] ... ]
+                                             #. multiple list comprehension
+[[x;y] ? x\[1 2 3 4]; y\[1 2 3 4]; < #x #y]  #. => [[1 2][1 3][1 4][2 3][2 4] ... ]
+                                             #. multiple list comprehension with a filter
+
 ```
 ### Object `obj`
 Objects can take strings, numbers, and function names as object keys. Keys and values are separated by backslashes.
 ```
-{0\5;a\7;"#\,"\7}  #. note that semicolons are optional in most cases
+{
+  0\5;
+  a\7;
+  "#\,"\7
+}
+#. note that semicolons are optional in most cases
 ```
 ### Expression List `arg`
 This executes everything inside it before returning the last result. This can also be used as a parser cue.
@@ -83,7 +101,7 @@ This executes everything inside it before returning the last result. This can al
 ("asdf" 7) #. => 7
 
 #. You can leave out the trailing parenthesis at the end of a program.
-("asdf"7
+("asdf" 7
 ```
 You can force anything to be applied by wrapping it inside an expression list.
 ### Pattern matching `pm`
@@ -173,19 +191,19 @@ Note that `ref` can be used on any applicable datatype that is not `pt`.
 ### Conditional `cond`
 Takes a condition expression and 2 expressions, evaluating one or the other depending on the condition's truth value.
 ```
-(T?T?F)
+(T ? T ? F)
 #. is the same as
-(T??F)
+(T ? ? F)
 #. or
-(T?T?)
+(T ? T ?)
 #. or
-(T??)
+(T ? ?)
 
-(T?5?6) #. => 5
-(F?5?6) #. => 6
+(T ? 5 ? 6) #. => 5
+(F ? 5 ? 6) #. => 6
 
 #. each non-condition part can take multiple expressions
-(T?+4 5;-6 7?9 8 6)
+(T ? +4 5;-6 7 ? 9 8 6)
 ```
 ### Regular Expression `rgx`
 Wonder currently uses the [XRegExp](http://xregexp.com) flavor, although there are plans to create a custom flavor.
