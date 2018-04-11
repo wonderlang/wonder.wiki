@@ -108,9 +108,9 @@ You can force anything to be applied by wrapping it inside an expression list.
 Almost the same syntax as an object, but with a leading `.` and an optional default expression at the end. These act like functions.
 ```
 f\ .{
-  0\1;
-  1\3;
-  5\@ol"ayy";
+  0\ 1;
+  1\ 3;
+  5\ @ol"ayy";
   @["not 0, 1, or 5: "; #0]
 }
 f 0      #. => 1
@@ -125,7 +125,15 @@ f\ 1\\3;
 f\ 5\\@ol"ayy";
 f\  \\@["not 0, 1, or 5: "; #0];
 ```
-You can combine the two forms to create pattern matches more conveniently.
+It is also possible to write conditional pattern matching with `?` instead of `\\`.
+```
+f\ .{
+  >1 ? "less than 1";
+  <1 ? "greater than 1";
+}
+f\ =1 ? "equal to 1";
+```
+The condition can be any expression that will take the argument passed to the pattern matching.
 ### Name `fn`
 Names are valid function/variable names matched by the regex <code>/[^ \n;0-9".[\]\\(){}@#TF?\`]+/g</code>. You may need to separate names with spaces; for example, `+-` is very different from `+ -`.
 
