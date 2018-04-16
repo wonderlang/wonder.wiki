@@ -28,6 +28,16 @@ a\@5[1 2 a 4 5]
 What's the difference? Well, the first line is 2 expressions: a declaration and a list, but the second line is merely an application nested inside a declaration. Also, inside the list, there is a 1-argument application for the first line, but the second line contains a 2-argument application.
 
 ## Types
+### Undefined `u`
+This is usually a fallback value for functions that need a separate falsy value from `F` itself.
+```
+U
+```
+### Boolean `bool`
+```
+T #. true
+F #. false
+```
 ### Number `num`
 Numbers can have a precision of up to 1000 as set with the `E` function. Negation is achieved with `_`.
 ```
